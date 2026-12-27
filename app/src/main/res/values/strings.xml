@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">StashPaper</string>
+    <string name="sfw_mode">SFW wallpaper</string>
+    <string name="set_sfw">Set as SFW wallpaper</string>
+    <string name="wallpaper_description">Rotating images from your Stash</string>
+    <string name="widget_sfw">SFW</string>
+</resources>
